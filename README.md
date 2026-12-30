@@ -1,6 +1,8 @@
 # 양자컴퓨터 구조
 
-양자컴퓨터의 내부 구조를 직접 돌려 볼 수 있는 3D 모델과 참고문헌으로 정리하는 사이트입니다.
+양자컴퓨터의 내부 구조를 직접 돌려 볼 수 있는 3D 모델과 참고문헌으로 정리하는 사이트입니다:
+https://chanyoung4math.github.io/quantum-computer-architecture/
+
 빌드 과정이 없는 정적 사이트라 GitHub Pages에 그대로 올라갑니다.
 
 ## 로컬에서 보기
