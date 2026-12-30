@@ -1,41 +1,41 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>양자컴퓨터 구조</title>
-<meta name="claude:search" content="양자컴퓨터의 내부 구조를 돌려 볼 수 있는 3D 모델로 정리한 사이트. 초전도체와 광학 방식의 장치, 칩, 소자를 부품별로 설명하고 논문, 기사, 책을 날짜순으로 모읍니다.">
-<meta name="description" content="양자컴퓨터의 내부 구조를 돌려 볼 수 있는 3D 모델로 정리한 사이트. 초전도체와 광학 방식의 장치, 칩, 소자를 부품별로 설명하고 논문, 기사, 책을 날짜순으로 모읍니다.">
-<meta property="og:title" content="양자컴퓨터 구조">
-<meta property="og:description" content="양자컴퓨터의 내부 구조를 돌려 볼 수 있는 3D 모델로 정리한 사이트. 초전도체와 광학 방식의 장치, 칩, 소자를 부품별로 설명하고 논문, 기사, 책을 날짜순으로 모읍니다.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2cc1'/%3E%3Cg fill='%23e9b04a'%3E%3Crect x='4' y='5' width='24' height='3'/%3E%3Crect x='6' y='12' width='20' height='3'/%3E%3Crect x='9' y='19' width='14' height='3'/%3E%3Crect x='13' y='24' width='6' height='5'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/orbit@6.0.1/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-kr@6.0.1/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-kr@6.0.1/600.css">
+<title>Quantum Computer Architecture</title>
+<meta name="claude:search" content="Interactive 3D models of what is inside a quantum computer. Explains superconducting and photonic machines, chips and devices part by part, with papers, articles and books in date order. White stars on black.">
+<meta name="description" content="Interactive 3D models of what is inside a quantum computer. Explains superconducting and photonic machines, chips and devices part by part, with papers, articles and books in date order. White stars on black.">
+<meta property="og:title" content="Quantum Computer Architecture">
+<meta property="og:description" content="Interactive 3D models of what is inside a quantum computer. Explains superconducting and photonic machines, chips and devices part by part, with papers, articles and books in date order. White stars on black.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cg fill='%23e9b04a'%3E%3Crect x='4' y='5' width='24' height='3'/%3E%3Crect x='6' y='12' width='20' height='3'/%3E%3Crect x='9' y='19' width='14' height='3'/%3E%3Crect x='13' y='24' width='6' height='5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/newsreader@6.0.2/opsz.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@6.0.1/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@6.0.1/600.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-field="superconducting">
+<body>
 <header class="top">
-  <a href="index.html">양자컴퓨터 구조</a>
-  <nav aria-label="주 메뉴"><a href="superconducting/index.html">초전도체</a><a href="photonic/index.html">광학</a><a href="#references">참고문헌</a></nav>
+  <a href="index.html">Quantum Computer Architecture</a>
+  <nav aria-label="Main"><a href="superconducting/index.html">Superconducting</a><a href="photonic/index.html">Photonic</a><a href="#references">References</a></nav>
 </header>
 <main>
 <section class="stage hero" data-model="cryostat" data-spin>
   <div class="text">
-    <div class="head"><h1>양자컴퓨터는 어떻게 생겼을까</h1><p class="lead">초전도 양자컴퓨터의 본체인 희석 냉동기입니다. 아래로 갈수록 차가워지고, 맨 아래에 칩이 있습니다.</p></div>
-    <div class="info" aria-live="polite"><p>부품에 커서를 올리면 테두리가 생기고 설명이 나옵니다. 누르면 선택이 유지됩니다. 모델은 끌어서 돌려 보세요.</p></div>
+    <div class="head"><h1>What a quantum computer looks like</h1><p class="lead">This is a dilution refrigerator, the body of a superconducting quantum computer. It gets colder towards the bottom, where the chip sits.</p></div>
+    <div class="info" aria-live="polite"><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
   </div>
   <div class="view"></div>
-  <ul class="parts" aria-label="부품 목록"></ul>
+  <ul class="parts" aria-label="Parts"></ul>
 </section>
-<div class="band"><h2>큐비트를 만드는 방법들</h2><p>무엇을 큐비트로 쓰느냐에 따라 기계의 모습이 완전히 달라집니다. 초전도체와 광학부터 차례로 채워 갑니다.</p></div>
+<div class="band"><h2>Ways to build a qubit</h2><p>What you choose as a qubit changes the whole machine. The site starts with superconducting and photonic designs, and others will follow.</p></div>
 <ul class="gallery"></ul>
-<div class="band" id="references"><h2>참고문헌</h2><p>이 사이트를 만들며 읽은 자료입니다. 새 자료를 계속 더합니다.</p></div>
+<div class="band" id="references"><h2>References</h2><p>Sources behind this site, newest first. The list keeps growing.</p></div>
 <div class="refs"></div>
 </main>
 <footer class="foot">
-  <span>모델은 이해를 돕기 위해 단순화했고 실제 비율과 다릅니다.</span>
-  <a href="https://github.com/chanyoung4math/quantum-computer-architecture">GitHub 저장소</a>
+  <span>The models are simplified for clarity and are not to scale.</span>
+  <a href="https://github.com/chanyoung4math/quantum-computer-architecture">GitHub repository</a>
 </footer>
 <script type="module" src="js/page.js"></script>
 </body>

@@ -20,7 +20,7 @@ const quadFrag = `
     // 부품 바로 바깥은 어두운 선, 그 바깥은 흰 테두리. 흰 부품도 구분된다
     near = max(near, gap);
     float edge = near * (1. - inside), dark = gap * (1. - inside);
-    gl_FragColor = vec4(mix(color, vec3(.03, .05, .22), dark), max(edge, inside * .14));
+    gl_FragColor = vec4(mix(color, vec3(0.), dark), max(edge, inside * .14));
   }`;
 
 export class Viewer {
@@ -41,7 +41,7 @@ export class Viewer {
     this.scene.environmentIntensity = 0.75;
     const key = new THREE.DirectionalLight(0xffffff, 2.2);
     key.position.set(4, 7, 6);
-    const rim = new THREE.DirectionalLight(0xbfd4ff, 1.4);
+    const rim = new THREE.DirectionalLight(0xbfd4ff, 2.6);
     rim.position.set(-6, 2, -5);
     this.scene.add(key, rim);
 

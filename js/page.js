@@ -1,5 +1,8 @@
 // 페이지 공통: 3D 무대, 갤러리, 참고문헌
 import { references } from '../data/references.js';
+import { stars } from './stars.js';
+
+document.querySelectorAll('.stage, .band, .prose').forEach(stars);
 
 const el = (tag, props = {}, ...kids) => {
   const n = Object.assign(document.createElement(tag), props);
@@ -46,7 +49,7 @@ async function setupStage(stage) {
   } catch (err) {
     console.error(err);
     canvas.remove();
-    view.append(el('p', { className: 'nogl', textContent: '이 브라우저에서는 3D 모델을 표시할 수 없습니다. WebGL을 켜면 볼 수 있고, 부품 설명은 목록에서 읽을 수 있습니다.' }));
+    view.append(el('p', { className: 'nogl', textContent: 'This browser cannot show the 3D model. Turn on WebGL to see it. You can still read about each part from the list.' }));
     viewer = { setActive() {} };
   }
 
@@ -65,9 +68,10 @@ async function setupStage(stage) {
   if (viewer.reset) {
     const tool = (label, text, fn) => { const b = el('button', { type: 'button', textContent: text, title: label, onclick: fn }); b.setAttribute('aria-label', label); return b; };
     view.append(el('div', { className: 'tools' },
-      tool('확대', '+', () => viewer.zoomBy(0.8)), tool('축소', '−', () => viewer.zoomBy(1.25)), tool('처음 시점으로', '처음 시점', () => viewer.reset())));
+      tool('Zoom in', '+', () => viewer.zoomBy(0.8)), tool('Zoom out', '−', () => viewer.zoomBy(1.25)), tool('Reset view', 'Reset view', () => viewer.reset())));
   }
   stage.viewer = viewer;
+  stage.dispatchEvent(new Event('ready'));
 }
 
 const lazy = new IntersectionObserver(entries => entries.forEach(e => {
@@ -86,7 +90,7 @@ if (gallery) {
       el('img', { src: `img/${a.id}.webp`, alt: '', width: 1000, height: 800, loading: 'lazy' }),
       el('img', { src: `img/${a.id}-outline.webp`, alt: '', width: 1000, height: 800, loading: 'lazy', className: 'outline' }));
     const words = el('span', { className: 'words' }, el('strong', { textContent: a.name }), el('span', { textContent: a.text }));
-    if (!a.href) words.append(el('em', { textContent: '준비 중' }));
+    if (!a.href) words.append(el('em', { textContent: 'Coming soon' }));
     const item = a.href ? el('a', { href: a.href }, pic, words) : el('div', {}, pic, words);
     item.dataset.field = a.id;
     gallery.append(el('li', { className: a.href ? 'open' : '' }, item));
@@ -94,9 +98,10 @@ if (gallery) {
 }
 
 /* 참고문헌: <div class="refs" data-topic="photonic">, data-topic 이 없으면 전체 */
-const TYPES = { paper: '논문', article: '기사', book: '책' };
-const TOPICS = { superconducting: '초전도체', photonic: '광학', semiconductor: '반도체', 'neutral-atom': '중성원자', 'trapped-ion': '이온 트랩', general: '공통' };
-const day = d => { const [, m, dd] = d.split('-'); return m ? `${+m}월${dd ? ` ${+dd}일` : ''}` : ''; };
+const TYPES = { paper: 'Paper', article: 'Article', book: 'Book' };
+const TOPICS = { superconducting: 'Superconducting', photonic: 'Photonic', semiconductor: 'Semiconductor', 'neutral-atom': 'Neutral atom', 'trapped-ion': 'Trapped ion', general: 'General' };
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const day = d => { const [, m, dd] = d.split('-'); return m ? `${dd ? `${+dd} ` : ''}${MONTHS[m - 1]}` : ''; };
 
 for (const box of document.querySelectorAll('.refs')) {
   const topic = box.dataset.topic;
@@ -119,8 +124,8 @@ for (const box of document.querySelectorAll('.refs')) {
   };
   const bar = el('div', { className: 'filter' });
   bar.setAttribute('role', 'group');
-  bar.setAttribute('aria-label', '자료 종류');
-  for (const [k, label] of [['', '전체'], ...Object.entries(TYPES)]) {
+  bar.setAttribute('aria-label', 'Filter by type');
+  for (const [k, label] of [['', 'All'], ['paper', 'Papers'], ['article', 'Articles'], ['book', 'Books']]) {
     const n = mine.filter(r => !k || r.type === k).length;
     const b = el('button', { type: 'button', textContent: `${label} ${n}` });
     b.setAttribute('aria-pressed', !k);

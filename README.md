@@ -19,7 +19,8 @@ python3 -m http.server 8000   # http://localhost:8000
 | `data/architectures.js` | 갤러리 항목 |
 | `js/models/` | 3D 모델과 부품 설명 |
 | `js/viewer.js` | 회전, 확대, 테두리 효과 |
-| `css/style.css` | 디자인. 구조별 색은 맨 위에 있음 |
+| `js/stars.js` | 배경의 별 |
+| `css/style.css` | 디자인. 색과 제목 폰트는 맨 위에 있음 |
 
 ## 참고문헌 추가
 
@@ -29,7 +30,7 @@ python3 -m http.server 8000   # http://localhost:8000
 ## 새 구조 추가
 
 1. `js/models/`에 모델을 만듭니다. `parts`의 `id`와 `build()`가 돌려주는 이름이 같으면 테두리와 설명이 자동으로 연결됩니다.
-2. `photonic/index.html`을 복사해 새 폴더에 두고 `data-model`, `data-field`, `data-topic`과 본문을 바꿉니다.
+2. `photonic/index.html`을 복사해 새 폴더에 두고 `data-model`, `data-topic`과 본문을 바꿉니다.
 3. `data/architectures.js`에서 그 항목의 `href`를 채웁니다.
 4. 갤러리 그림은 `tools/render_thumbs.py`로 다시 만듭니다.
 

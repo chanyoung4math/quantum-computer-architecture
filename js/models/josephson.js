@@ -7,11 +7,11 @@ export default {
   view: { target: [0, 0.1, 0], from: [0.8, 0.75, 1] },
   maxPolar: Math.PI * 0.49,
   parts: [
-    { id: 'top', name: '위쪽 전극', value: '초전도체', text: '나중에 올린 알루미늄 층입니다. 산화막을 사이에 두고 아래 전극과 겹치는 넓이가 접합의 세기를 정합니다.' },
-    { id: 'barrier', name: '산화막 장벽', value: '절연체', text: '두께가 1~2 nm인 알루미늄 산화막(AlOx)입니다. 전기가 통하지 않는 막이지만 쿠퍼쌍은 양자 터널링으로 통과합니다. 보이도록 실제 비율보다 두껍게 그렸습니다.' },
-    { id: 'bottom', name: '아래쪽 전극', value: '초전도체', text: '먼저 올린 알루미늄 층입니다. 표면을 산소에 노출해 얇은 산화막을 만든 다음, 그 위에 두 번째 층을 올립니다.' },
-    { id: 'pairs', name: '쿠퍼쌍', value: '전하 운반자', text: '초전도체에서 짝을 이룬 두 전자입니다. 두 전극의 위상차 φ에 따라 I = I_c sin φ 만큼의 전류가 전압 없이 흐릅니다.' },
-    { id: 'substrate', name: '기판', value: '재료', text: '전극을 받치는 실리콘 또는 사파이어입니다.' },
+    { id: 'top', name: "Top electrode", value: "Superconductor", text: "The aluminium layer deposited second. The area where it overlaps the bottom electrode, across the oxide, sets the strength of the junction." },
+    { id: 'barrier', name: "Oxide barrier", value: "Insulator", text: "Aluminium oxide (AlOx) 1 to 2 nm thick. It does not conduct, yet Cooper pairs pass through it by quantum tunnelling. Drawn thicker than scale so you can see it." },
+    { id: 'bottom', name: "Bottom electrode", value: "Superconductor", text: "The aluminium layer deposited first. Its surface is exposed to oxygen to grow a thin oxide before the second layer goes on top." },
+    { id: 'pairs', name: "Cooper pairs", value: "Charge carriers", text: "Pairs of electrons in the superconductor. A current I = I_c sin φ flows without any voltage, set by the phase difference φ between the electrodes." },
+    { id: 'substrate', name: "Substrate", value: "Material", text: "The silicon or sapphire that supports the electrodes." },
   ],
   build: () => ({
     substrate: part([mat.silicon, rbox(6, 0.4, 3.8, 0, -0.42, 0, 0.05)]),

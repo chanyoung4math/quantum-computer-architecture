@@ -1,52 +1,52 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>광학 양자컴퓨터 구조</title>
-<meta name="claude:search" content="광학 양자컴퓨터를 모듈형 랙 시스템, 광집적회로, 마흐-젠더 간섭계의 세 크기로 살펴보는 3D 모델과 참고문헌.">
-<meta name="description" content="광학 양자컴퓨터를 모듈형 랙 시스템, 광집적회로, 마흐-젠더 간섭계의 세 크기로 살펴보는 3D 모델과 참고문헌.">
-<meta property="og:title" content="광학 양자컴퓨터 구조">
-<meta property="og:description" content="광학 양자컴퓨터를 모듈형 랙 시스템, 광집적회로, 마흐-젠더 간섭계의 세 크기로 살펴보는 3D 모델과 참고문헌.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2cc1'/%3E%3Cg fill='%23e9b04a'%3E%3Crect x='4' y='5' width='24' height='3'/%3E%3Crect x='6' y='12' width='20' height='3'/%3E%3Crect x='9' y='19' width='14' height='3'/%3E%3Crect x='13' y='24' width='6' height='5'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/orbit@6.0.1/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-kr@6.0.1/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-kr@6.0.1/600.css">
+<title>Photonic quantum computers</title>
+<meta name="claude:search" content="Interactive 3D models of a photonic quantum computer at three scales: modular racks, photonic chip and Mach–Zehnder interferometer, with dated references.">
+<meta name="description" content="Interactive 3D models of a photonic quantum computer at three scales: modular racks, photonic chip and Mach–Zehnder interferometer, with dated references.">
+<meta property="og:title" content="Photonic quantum computers">
+<meta property="og:description" content="Interactive 3D models of a photonic quantum computer at three scales: modular racks, photonic chip and Mach–Zehnder interferometer, with dated references.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cg fill='%23e9b04a'%3E%3Crect x='4' y='5' width='24' height='3'/%3E%3Crect x='6' y='12' width='20' height='3'/%3E%3Crect x='9' y='19' width='14' height='3'/%3E%3Crect x='13' y='24' width='6' height='5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/newsreader@6.0.2/opsz.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@6.0.1/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@6.0.1/600.css">
 <link rel="stylesheet" href="../css/style.css">
 </head>
-<body data-field="photonic">
+<body>
 <header class="top">
-  <a href="../index.html">양자컴퓨터 구조</a>
-  <nav aria-label="주 메뉴"><a href="../superconducting/index.html">초전도체</a><a href="../photonic/index.html" aria-current=page>광학</a><a href="#references">참고문헌</a></nav>
+  <a href="../index.html">Quantum Computer Architecture</a>
+  <nav aria-label="Main"><a href="../superconducting/index.html">Superconducting</a><a href="../photonic/index.html" aria-current=page>Photonic</a><a href="#references">References</a></nav>
 </header>
 <main>
 <section class="stage hero" data-model="photonic-racks" data-spin>
   <div class="text">
-    <div class="head"><h1>광학</h1><p class="lead">빛으로 계산하는 양자컴퓨터는 냉동기보다 데이터센터를 닮았습니다. Xanadu의 Aurora 구성을 단순화한 모델입니다.</p></div>
-    <div class="info" aria-live="polite"><p>부품에 커서를 올리면 테두리가 생기고 설명이 나옵니다. 누르면 선택이 유지됩니다. 모델은 끌어서 돌려 보세요.</p></div>
+    <div class="head"><h1>Photonic</h1><p class="lead">A quantum computer that runs on light looks more like a data centre than a refrigerator. This model simplifies the layout of Xanadu’s Aurora.</p></div>
+    <div class="info" aria-live="polite"><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
   </div>
   <div class="view"></div>
-  <ul class="parts" aria-label="부품 목록"></ul>
-</section><section class="prose"><h2>측정으로 계산하는 빛</h2><div class="body"><p>광자는 주변과 거의 상호작용하지 않습니다. 그래서 상온에서도 양자 상태를 오래 유지하지만, 같은 이유로 광자끼리 상호작용하는 2큐비트 게이트를 만들기가 어렵습니다.</p><p>이 문제를 푸는 방법이 측정입니다. 작은 얽힘 상태를 많이 만들고, 간섭과 측정으로 이어 붙여 큰 얽힘 상태를 만든 다음, 그 상태를 차례로 측정하며 계산을 진행합니다. 앞선 측정 결과가 다음 측정 기준을 정합니다.</p><p>큐비트를 담는 방식은 크게 둘입니다. 단일 광자가 어느 길에 있는지를 쓰는 이산 변수 방식(PsiQuantum)과, 빛의 진폭과 위상에 정보를 담는 연속 변수 방식(Xanadu)입니다.</p></div><dl class="facts"><div><dt>큐비트</dt><dd>광자의 경로, 또는 빛의 진폭과 위상(GKP 상태)</dd></div><div><dt>동작 온도</dt><dd>대부분 상온, 검출기만 극저온</dd></div><div><dt>제어</dt><dd>위상 변조기와 광 스위치</dd></div><div><dt>측정</dt><dd>광자 수 검출, 호모다인 검출</dd></div><div><dt>연결</dt><dd>광섬유로 칩과 랙을 자유롭게</dd></div><div><dt>남은 과제</dt><dd>광손실, 확률적인 광원, 빠른 실시간 제어</dd></div></dl></section><section class="stage" data-model="photonic-chip">
+  <ul class="parts" aria-label="Parts"></ul>
+</section><section class="prose"><h2>Computing by measuring light</h2><div class="body"><p>Photons barely interact with their surroundings. That lets them keep a quantum state at room temperature, but it also makes two-qubit gates hard, because photons barely interact with each other either.</p><p>Measurement gets around this. The machine makes many small entangled states, joins them into a large one through interference and measurement, then computes by measuring that state step by step. Each result decides how the next measurement is made.</p><p>There are two main ways to store the qubit. Discrete-variable machines (PsiQuantum) use which path a single photon takes. Continuous-variable machines (Xanadu) use the amplitude and phase of light.</p></div><dl class="facts"><div><dt>Qubit</dt><dd>Path of a photon, or amplitude and phase of light (GKP states)</dd></div><div><dt>Temperature</dt><dd>Mostly room temperature, with cryogenic detectors</dd></div><div><dt>Control</dt><dd>Phase shifters and optical switches</dd></div><div><dt>Measurement</dt><dd>Photon counting and homodyne detection</dd></div><div><dt>Connectivity</dt><dd>Flexible, through fibre between chips and racks</dd></div><div><dt>Open problems</dt><dd>Photon loss, random sources, fast real-time control</dd></div></dl></section><section class="stage" data-model="photonic-chip">
   <div class="text">
-    <div class="head"><h2>칩</h2><p class="lead">빛이 왼쪽에서 들어와 광원, 간섭계, 검출기를 차례로 지납니다. 여러 연구의 구성 요소를 칩 하나에 모아 그렸습니다.</p></div>
-    <div class="info" aria-live="polite"><p>부품에 커서를 올리면 테두리가 생기고 설명이 나옵니다. 누르면 선택이 유지됩니다. 모델은 끌어서 돌려 보세요.</p></div>
+    <div class="head"><h2>The chip</h2><p class="lead">Light enters on the left and passes through sources, interferometers and detectors. This drawing gathers components from several designs on one chip.</p></div>
+    <div class="info" aria-live="polite"><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
   </div>
   <div class="view"></div>
-  <ul class="parts" aria-label="부품 목록"></ul>
+  <ul class="parts" aria-label="Parts"></ul>
 </section><section class="stage" data-model="mzi">
   <div class="text">
-    <div class="head"><h2>소자: <span class="nb">마흐-젠더</span> 간섭계</h2><p class="lead">간섭계 그물을 이루는 한 칸입니다. 위상 두 개로 큐비트 하나의 게이트를 만듭니다.</p></div>
-    <div class="info" aria-live="polite"><p>부품에 커서를 올리면 테두리가 생기고 설명이 나옵니다. 누르면 선택이 유지됩니다. 모델은 끌어서 돌려 보세요.</p></div>
+    <div class="head"><h2>The Mach–Zehnder interferometer</h2><p class="lead">One cell of the interferometer mesh. Its two phases make a gate on a single qubit.</p></div>
+    <div class="info" aria-live="polite"><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
   </div>
   <div class="view"></div>
-  <ul class="parts" aria-label="부품 목록"></ul>
-</section><div class="band" id="references"><h2>참고문헌</h2><p>광학 방식과 관련된 논문, 기사, 책을 최신순으로 정리합니다.</p></div>
+  <ul class="parts" aria-label="Parts"></ul>
+</section><div class="band" id="references"><h2>References</h2><p>Papers, articles and books on photonic quantum computers, newest first.</p></div>
 <div class="refs" data-topic="photonic"></div>
 </main>
 <footer class="foot">
-  <span>모델은 이해를 돕기 위해 단순화했고 실제 비율과 다릅니다.</span>
-  <a href="https://github.com/chanyoung4math/quantum-computer-architecture">GitHub 저장소</a>
+  <span>The models are simplified for clarity and are not to scale.</span>
+  <a href="https://github.com/chanyoung4math/quantum-computer-architecture">GitHub repository</a>
 </footer>
 <script type="module" src="../js/page.js"></script>
 </body>
