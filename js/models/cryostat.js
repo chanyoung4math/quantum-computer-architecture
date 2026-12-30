@@ -68,16 +68,16 @@ export default {
   parts: [
     { id: 'pulse', name: "Pulse tube cooler", value: "Cooling", text: "Compresses and expands helium gas to cool the 50 K and 4 K stages. It is what makes the refrigerator “dry”: nobody has to refill liquid helium." },
     { id: 'rt', name: "Room-temperature flange", value: "300 K", text: "The lid of the vacuum vessel. Every signal line from the control electronics enters the machine through this plate." },
-    { id: 'k50', name: "50 K stage", value: "about 50 K", text: "The first barrier against heat radiation from outside and heat travelling down the cables. It has the most cooling power, tens of watts." },
-    { id: 'k4', name: "4 K stage", value: "about 4 K", text: "Close to the temperature of liquid helium, cold enough for superconducting NbTi cables from here down. The low-noise HEMT amplifiers that boost the readout signal also sit here." },
-    { id: 'still', name: "Still", value: "about 1 K", text: "Evaporates ³He to keep it circulating. That circulation is what keeps the cooling below running." },
-    { id: 'cp', name: "Cold plate", value: "about 100 mK", text: "An intermediate stage between the still and the mixing chamber. It removes another share of the thermal noise in the cables." },
-    { id: 'mxc', name: "Mixing chamber plate", value: "about 10 mK", text: "The coldest plate. A 5 GHz qubit has an excitation energy equivalent to about 240 mK, so it must be far colder than that to stay in its ground state." },
+    { id: 'k50', name: "50 K stage", value: "~50 K", text: "The first barrier against heat radiation from outside and heat travelling down the cables. It has the most cooling power, tens of watts." },
+    { id: 'k4', name: "4 K stage", value: "~4 K", text: "Close to the temperature of liquid helium, cold enough for superconducting NbTi cables from here down. The low-noise HEMT amplifiers that boost the readout signal also sit here." },
+    { id: 'still', name: "Still", value: "~1 K", text: "Evaporates ³He to keep it circulating. That circulation is what keeps the cooling below running." },
+    { id: 'cp', name: "Cold plate", value: "~100 mK", text: "An intermediate stage between the still and the mixing chamber. It removes another share of the thermal noise in the cables." },
+    { id: 'mxc', name: "Mixing chamber plate", value: "~10 mK", text: "The coldest plate. A 5 GHz qubit has an excitation energy equivalent to about 240 mK, so it must be far colder than that to stay in its ground state." },
     { id: 'dilution', name: "Dilution unit", value: "Cooling", text: "³He atoms absorb heat as they cross from a concentrated phase into a dilute one. The spiral heat exchangers precool incoming ³He, and the cooling happens in the mixing chamber at the bottom." },
     { id: 'coax', name: "Coaxial cables", value: "Signal", text: "Carry the microwave pulses that control the qubits and the signals that read them. They must pass signals well but heat poorly, so they are made of stainless steel or NbTi." },
     { id: 'atten', name: "Attenuators", value: "Signal", text: "Reduce the thermal noise that follows the signal down from room temperature. One published design places 20 dB at the 4 K, cold plate and mixing chamber stages." },
     { id: 'shield', name: "Magnetic shield", value: "Protection", text: "Blocks stray magnetic fields and infrared light. The front is cut away here so you can see inside." },
-    { id: 'qpu', name: "Quantum processor", value: "about 10 mK", text: "The chip that holds the qubits. The whole structure above exists to keep this fingernail-sized chip cold and quiet." },
+    { id: 'qpu', name: "Quantum processor", value: "~10 mK", text: "The chip that holds the qubits. The whole structure above exists to keep this fingernail-sized chip cold and quiet." },
   ],
   build() {
     const shield = new THREE.CylinderGeometry(0.56, 0.56, 1.35, 48, 1, true, Math.PI * 0.42, Math.PI * 1.36);

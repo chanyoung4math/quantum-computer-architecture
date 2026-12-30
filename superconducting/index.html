@@ -22,22 +22,22 @@
 <main>
 <section class="stage hero" data-model="cryostat" data-spin>
   <div class="text">
-    <div class="head"><h1>Superconducting</h1><p class="lead">Cool an electrical circuit far enough and the whole circuit behaves like an atom. Go from the refrigerator to the chip, and from the chip to a single device.</p></div>
-    <div class="info" aria-live="polite"><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
+    <div class="head"><h1 class="long">Superconducting</h1></div>
+    <div class="info" aria-live="polite"><p class="lead">Cool an electrical circuit far enough and the whole circuit behaves like an atom. Go from the refrigerator to the chip, and from the chip to a single device.</p><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
   </div>
   <div class="view"></div>
   <ul class="parts" aria-label="Parts"></ul>
 </section><section class="prose"><h2>An artificial atom made from a circuit</h2><div class="body"><p>Connect an inductor and a capacitor and you get an oscillator with evenly spaced energy levels. Because the gaps are all equal, you cannot pick out just two levels to use.</p><p>Replace the inductor with a Josephson junction and the gaps become uneven. Now microwaves can address only the lowest two levels, and those two become the qubit. Adding a large capacitor makes it insensitive to charge noise. That design is the transmon, the most widely used type today.</p><p>These chips are made with processes similar to those for semiconductors, and their gates are fast. In return, every qubit is slightly different, and more qubits mean more cables and more heat inside the refrigerator.</p></div><dl class="facts"><div><dt>Qubit</dt><dd>Two lowest energy levels of a transmon circuit</dd></div><div><dt>Temperature</dt><dd>About 10 mK</dd></div><div><dt>Control</dt><dd>Microwave pulses, roughly 4 to 8 GHz</dd></div><div><dt>Measurement</dt><dd>Frequency shift of a readout resonator</dd></div><div><dt>Connectivity</dt><dd>Neighbouring qubits on the chip</dd></div><div><dt>Open problems</dt><dd>Wiring and heat, qubit lifetime, links between chips</dd></div></dl></section><section class="stage" data-model="transmon-chip">
   <div class="text">
-    <div class="head"><h2>The chip</h2><p class="lead">The chip from the bottom of the refrigerator, enlarged. This simple layout has six qubits in a 2×3 grid.</p></div>
-    <div class="info" aria-live="polite"><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
+    <div class="head"><h2>The chip</h2></div>
+    <div class="info" aria-live="polite"><p class="lead">The chip from the bottom of the refrigerator, enlarged. This simple layout has six qubits in a 2×3 grid.</p><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
   </div>
   <div class="view"></div>
   <ul class="parts" aria-label="Parts"></ul>
 </section><section class="stage" data-model="josephson">
   <div class="text">
-    <div class="head"><h2>The Josephson junction</h2><p class="lead">The pink dot on the chip. A real one is a few hundred nanometres across, and it is what makes the circuit a qubit.</p></div>
-    <div class="info" aria-live="polite"><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
+    <div class="head"><h2>The Josephson junction</h2></div>
+    <div class="info" aria-live="polite"><p class="lead">The pink dot on the chip. A real one is a few hundred nanometres across, and it is what makes the circuit a qubit.</p><p>Point at a part to outline it and read what it does. Click to keep it selected. Drag to turn the model.</p></div>
   </div>
   <div class="view"></div>
   <ul class="parts" aria-label="Parts"></ul>
@@ -45,7 +45,7 @@
 <div class="refs" data-topic="superconducting"></div>
 </main>
 <footer class="foot">
-  <span>The models are simplified for clarity and are not to scale.</span>
+  <p>This site is made with the help of AI and is still being checked. It may contain mistakes, so treat it as a starting point and rely on the original sources. The models are simplified and not to scale.</p>
   <a href="https://github.com/chanyoung4math/quantum-computer-architecture">GitHub repository</a>
 </footer>
 <script type="module" src="../js/page.js"></script>

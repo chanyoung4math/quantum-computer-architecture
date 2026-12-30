@@ -33,7 +33,7 @@ export default {
     { id: 'filter', name: "Pump filters", value: "Noise removal", text: "Remove only the bright pump light. A single leftover pump photon could be counted as signal, so the filtering must be very strong." },
     { id: 'mesh', name: "Interferometer mesh", value: "Linear optical circuit", text: "A grid of Mach–Zehnder interferometers. With enough of them, it can perform any unitary transformation between N modes. This one has 6 modes." },
     { id: 'heater', name: "Phase shifters", value: "Control", text: "Change the refractive index by gently heating the waveguide or applying an electric field. The phase values are the program of the circuit." },
-    { id: 'detector', name: "Single-photon detectors", value: "about 2 to 4 K", text: "Superconducting nanowires (SNSPDs). One photon briefly breaks superconductivity where it lands and creates an electrical signal. This part needs cooling." },
+    { id: 'detector', name: "Single-photon detectors", value: "2–4 K", text: "Superconducting nanowires (SNSPDs). One photon briefly breaks superconductivity where it lands and creates an electrical signal. This part needs cooling." },
     { id: 'pads', name: "Contact pads", value: "Connection", text: "Connect the phase shifters and detectors to outside electronics." },
     { id: 'chip', name: "Silicon substrate", value: "Material", text: "Can be made with existing semiconductor factory processes. The waveguides are silicon or silicon nitride, surrounded by silicon oxide." },
   ],
