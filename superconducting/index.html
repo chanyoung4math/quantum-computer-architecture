@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>초전도 양자컴퓨터 구조</title>
+<meta name="claude:search" content="초전도 양자컴퓨터를 희석 냉동기, 트랜스몬 칩, 조셉슨 접합의 세 크기로 살펴보는 3D 모델과 참고문헌.">
+<meta name="description" content="초전도 양자컴퓨터를 희석 냉동기, 트랜스몬 칩, 조셉슨 접합의 세 크기로 살펴보는 3D 모델과 참고문헌.">
+<meta property="og:title" content="초전도 양자컴퓨터 구조">
+<meta property="og:description" content="초전도 양자컴퓨터를 희석 냉동기, 트랜스몬 칩, 조셉슨 접합의 세 크기로 살펴보는 3D 모델과 참고문헌.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2cc1'/%3E%3Cg fill='%23e9b04a'%3E%3Crect x='4' y='5' width='24' height='3'/%3E%3Crect x='6' y='12' width='20' height='3'/%3E%3Crect x='9' y='19' width='14' height='3'/%3E%3Crect x='13' y='24' width='6' height='5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/orbit@6.0.1/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-kr@6.0.1/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-kr@6.0.1/600.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-field="superconducting">
+<header class="top">
+  <a href="../index.html">양자컴퓨터 구조</a>
+  <nav aria-label="주 메뉴"><a href="../superconducting/index.html" aria-current=page>초전도체</a><a href="../photonic/index.html">광학</a><a href="#references">참고문헌</a></nav>
+</header>
+<main>
+<section class="stage hero" data-model="cryostat" data-spin>
+  <div class="text">
+    <div class="head"><h1>초전도체</h1><p class="lead">전기 회로를 충분히 차갑게 하면 회로 전체가 원자처럼 행동합니다. 냉동기에서 칩, 칩에서 소자로 들어가 봅니다.</p></div>
+    <div class="info" aria-live="polite"><p>부품에 커서를 올리면 테두리가 생기고 설명이 나옵니다. 누르면 선택이 유지됩니다. 모델은 끌어서 돌려 보세요.</p></div>
+  </div>
+  <div class="view"></div>
+  <ul class="parts" aria-label="부품 목록"></ul>
+</section><section class="prose"><h2>회로로 만든 인공 원자</h2><div class="body"><p>인덕터와 축전기를 이으면 에너지 준위가 같은 간격으로 놓인 진동자가 됩니다. 간격이 모두 같으면 두 준위만 골라 쓸 수 없습니다.</p><p>인덕터 자리에 조셉슨 접합을 넣으면 준위 간격이 서로 달라집니다. 그러면 가장 낮은 두 준위만 골라 마이크로파로 제어할 수 있고, 이것이 큐비트가 됩니다. 접합에 큰 축전기를 붙여 전하 잡음에 둔감하게 만든 것이 오늘날 가장 널리 쓰이는 트랜스몬입니다.</p><p>칩을 반도체와 비슷한 공정으로 만들 수 있고 게이트가 빠릅니다. 대신 큐비트마다 특성이 조금씩 다르고, 큐비트가 늘수록 냉동기 안으로 들어갈 케이블과 열을 감당해야 합니다.</p></div><dl class="facts"><div><dt>큐비트</dt><dd>트랜스몬 회로의 가장 낮은 두 에너지 준위</dd></div><div><dt>동작 온도</dt><dd>약 10 mK</dd></div><div><dt>제어</dt><dd>대략 4~8 GHz 마이크로파 펄스</dd></div><div><dt>측정</dt><dd>읽기 공진기의 주파수 변화</dd></div><div><dt>연결</dt><dd>칩 위에서 이웃한 큐비트끼리</dd></div><div><dt>남은 과제</dt><dd>배선과 발열, 큐비트 수명, 칩 사이 연결</dd></div></dl></section><section class="stage" data-model="transmon-chip">
+  <div class="text">
+    <div class="head"><h2>칩</h2><p class="lead">냉동기 맨 아래에 있던 칩을 확대했습니다. 큐비트 6개를 2×3 격자로 놓은 단순한 배치입니다.</p></div>
+    <div class="info" aria-live="polite"><p>부품에 커서를 올리면 테두리가 생기고 설명이 나옵니다. 누르면 선택이 유지됩니다. 모델은 끌어서 돌려 보세요.</p></div>
+  </div>
+  <div class="view"></div>
+  <ul class="parts" aria-label="부품 목록"></ul>
+</section><section class="stage" data-model="josephson">
+  <div class="text">
+    <div class="head"><h2>소자: 조셉슨 접합</h2><p class="lead">칩에서 분홍색 점이던 부분입니다. 실제 크기는 수백 nm 정도이고, 큐비트를 큐비트답게 만드는 핵심입니다.</p></div>
+    <div class="info" aria-live="polite"><p>부품에 커서를 올리면 테두리가 생기고 설명이 나옵니다. 누르면 선택이 유지됩니다. 모델은 끌어서 돌려 보세요.</p></div>
+  </div>
+  <div class="view"></div>
+  <ul class="parts" aria-label="부품 목록"></ul>
+</section><div class="band" id="references"><h2>참고문헌</h2><p>초전도 방식과 관련된 논문, 기사, 책을 최신순으로 정리합니다.</p></div>
+<div class="refs" data-topic="superconducting"></div>
+</main>
+<footer class="foot">
+  <span>모델은 이해를 돕기 위해 단순화했고 실제 비율과 다릅니다.</span>
+  <a href="https://github.com/chanyoung4math/quantum-computer-architecture">GitHub 저장소</a>
+</footer>
+<script type="module" src="../js/page.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html><meta charset="utf-8"><title>갤러리 그림 만들기</title>
+<div style="width:1000px;height:800px"><canvas></canvas></div>
+<script type="module">
+import { Viewer } from '../js/viewer.js';
+import * as P from '../js/models/previews.js';
+const load = n => import(`../js/models/${n}.js`).then(m => m.default);
+const models = { superconducting: await load('cryostat'), photonic: await load('photonic-racks'), semiconductor: P.semiconductor, 'neutral-atom': P.neutralAtom, 'trapped-ion': P.trappedIon };
+window.ids = Object.keys(models);
+window.shot = (id, outline) => {
+  const box = document.querySelector('div'), c = document.createElement('canvas');
+  box.replaceChildren(c);
+  const v = new Viewer(c, models[id]);
+  v.setActive(outline ? 'all' : null);
+  v.render();
+  const url = c.toDataURL('image/webp', 0.9);
+  v.io.disconnect(); v.ro.disconnect(); v.renderer.dispose(); v.renderer.forceContextLoss();
+  return url;
+};
+window.ready = true;
+</script>
